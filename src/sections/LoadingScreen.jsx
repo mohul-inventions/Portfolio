@@ -55,7 +55,7 @@ export function LoadingScreen({ onComplete }) {
             <div className="absolute inset-0 bg-radial from-amber-500/20 to-transparent" />
             <span
               className="text-3xl font-black text-amber-400 tracking-tight"
-              style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               CR
             </span>

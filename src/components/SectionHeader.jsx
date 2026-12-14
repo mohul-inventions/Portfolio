@@ -21,7 +21,7 @@ export function SectionHeader({ number, tag, title, description, align = 'left' 
       {/* Main Heading with Masked Word-by-Word Upward Reveal (Requirement 10) */}
       <h2
         className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-[#f4f4f0]"
-        style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}
+        style={{ fontFamily: 'Space Grotesk, sans-serif' }}
       >
         {typeof title === 'string' ? (
           title.split(' ').map((word, idx) => (

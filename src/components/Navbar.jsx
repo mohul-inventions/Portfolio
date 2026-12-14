@@ -75,7 +75,7 @@ export function Navbar({
             >
               <span
                 className="text-xl sm:text-2xl font-black tracking-tight text-white group-hover:text-amber-400 transition-colors"
-                style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}
+                style={{ fontFamily: 'Space Grotesk, sans-serif' }}
               >
                 MOHUL
               </span>

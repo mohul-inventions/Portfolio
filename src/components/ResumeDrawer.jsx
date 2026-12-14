@@ -84,7 +84,7 @@ export function ResumeDrawer({ isOpen, onClose, playClick }) {
             {/* Header / Identity */}
             <div>
               <div className="flex items-center justify-between mb-1">
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight" style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                   {PERSONAL_INFO.name}
                 </h2>
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/30 text-amber-400">

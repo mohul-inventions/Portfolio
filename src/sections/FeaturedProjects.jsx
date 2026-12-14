@@ -159,7 +159,7 @@ export function FeaturedProjects({ playClick }) {
                       <span className="text-xs font-mono uppercase text-amber-400 tracking-wider font-semibold">
                         PROJECT {currentProject.number} // {currentProject.badge}
                       </span>
-                      <h4 className="text-2xl sm:text-3xl font-bold text-white tracking-tight" style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
+                      <h4 className="text-2xl sm:text-3xl font-bold text-white tracking-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                         {currentProject.title}
                       </h4>
                     </div>
@@ -322,7 +322,7 @@ export function FeaturedProjects({ playClick }) {
                       </div>
                     </div>
 
-                    <h3 className="text-xl font-bold text-white mb-1 tracking-tight" style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
+                    <h3 className="text-xl font-bold text-white mb-1 tracking-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                       {project.title}
                     </h3>
                     {project.subtitle && (

@@ -211,7 +211,7 @@ export function HeroSection({ mode, onOpenResume, playClick }) {
             {/* Stage 3: Masked Line-by-Line Editorial Headline (Requirement 10) */}
             <h1
               className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.05]"
-              style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               <span className="sr-only">C R Mohul Ram — Computer Science Engineer &amp; Full Stack Developer: </span>
               <span className="block overflow-hidden pb-1">

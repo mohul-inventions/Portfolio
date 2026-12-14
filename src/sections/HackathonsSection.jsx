@@ -34,7 +34,7 @@ export function HackathonsSection({ playClick }) {
                 <span className="text-xs font-mono uppercase tracking-widest text-amber-400 font-bold">
                   NATIONAL GRAND FINALE PRIZE WINNER // 2026
                 </span>
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight" style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
+                <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                   MED-AI-thon ’26 — 50h National MedTech Makeathon
                 </h3>
               </div>
@@ -66,7 +66,7 @@ export function HackathonsSection({ playClick }) {
                 <span className="text-xs font-mono uppercase tracking-widest text-amber-400 font-bold">
                   NATIONAL RECOGNITION // 2025
                 </span>
-                <h3 className="text-xl sm:text-2xl font-bold text-white tracking-tight" style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
+                <h3 className="text-xl sm:text-2xl font-bold text-white tracking-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                   Smart India Hackathon (SIH)
                 </h3>
               </div>
